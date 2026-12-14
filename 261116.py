@@ -120,8 +120,77 @@
 # s= a*2*pi
 # print(f'원의 넓이는 {x}')
 # print(f'원의 둘레길이는 {s : .1f}')
-a=int(input("윗변을 입력하세요 :"))
-b=int(input("밑변을 입력하세요 :"))
-c=int(input("높이를 입력하세요 :"))
-x=(b+a)*c/2
-print(f'사다리꼴의 넓이는 {x}')
+# a=int(input("윗변을 입력하세요 :"))
+# b=int(input("밑변을 입력하세요 :"))
+# c=int(input("높이를 입력하세요 :"))
+# x=(b+a)*c/2
+# print(f'사다리꼴의 넓이는 {x}')
+# str1='hello string'
+# st2="안녕 문자열"
+# str3="""안녕 변수!"""
+#  안녕 문자열! 안녕 파이썬!"""
+# print(str1{0}='d')
+# str1="파이썬"
+# str2="참 쉽다"
+# str3=str1 + ", " + str2 + "!!"
+# print(str3)
+# str1='hello string!'
+# str2="안녕 문자열!"
+# str3="""안녕 변수! 안녕 문자열! 안녕 파이썬!"""
+# str1='안녕 문자열'
+# print(str1)
+# str1= "파이썬  Lvup!"
+# str2=str1 * 3
+# print(str2)
+# nut1= '밤양갱'
+# nut2= "달디단 밤양갱"
+# nut3= """달디달고 달디달고 달디단 밤양갱 밤양갱 내가 먹고 싶었던 건, 달디단,밤양갱,밤양갱이야""" 
+# nut4=nut1 + nut2 + nut3
+# print(nut4)
+# sweat='달디'
+# sweat2= sweat * 10
+# number =255
+# message=sweat2 + ' ' + '단 밤양갱' + str(number) + '개
+# print(message)
+# line = "=" * 20
+# header= "밤양갱 대박 세일"
+# footer="놓치지마세요!"
+# message=line+"\n" + header + "\n" + line + "\n" + footer + "\n" + line
+# print(message)
+# h=input("아이디 : ")
+# p=input("비밀번호 :")
+# print(f'당신의 아이디는 "{h}"이며, 비밀번호는 "{p}"입니다. ')
+# str1="파이썬 문자열을 골라보자"
+# print(str1[0])
+# print(str1[1])
+# print(str1[10])
+# str2="이샘코딩학원"
+# print(str2[1:3])
+# print(str2[2:])
+# print(str2[ :2])
+# print(str2[ ::2])
+# print(str2[::-2])
+# word="문자열과 인덱스"
+# print(word[0])
+# print(word[3])
+# print(word[5])
+# print(word[-1])
+# word= "슬라이싱으로 다양하게 문자를 잘라봅시다"
+# print(word[0:4])
+# print(word[7:9])
+# print(word[5: ])
+# print(word[:12])
+# print(word[::3])
+# print(word[::-3])
+# song= "록도닳 고르마 이산두백 과물해동"
+# reverse = song[::-1]
+# print(reverse)
+# song="동해물과 백두산이 마르고 닳도록"
+# part_song=song[:4]
+# print(part_song)
+# part_song= song[5:13]
+# print(part_song)
+# part_song=song[14:]
+# print(part_song)
+h=input(문자열을 입력하세요 : {h})
+print(h[::2])
