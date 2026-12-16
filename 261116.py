@@ -192,5 +192,36 @@
 # print(part_song)
 # part_song=song[14:]
 # print(part_song)
-h=input(문자열을 입력하세요 : {h})
-print(h[::2])
+# h=input("문자열을 입력하세요")
+# print(h[1::2])
+# h=input("주민번호를 입력하세요")
+# print(h[2:6])
+# h ="타파에벅서이썬스나짱만스"
+# print(h[11]+h[0]+h[3]+h[7]+h[2]+h[4]+h[10]+h[8])
+# h="동해물과 백두산이 마르고 닳도록 하느님이 보우하사 우리나라 만세. 무궁화 삼천리 화려 강산 대한 사람, 대한으로 길이 보전하세."
+# print(h[33:35])
+# print(h[68:70])
+# f="강산"
+# h="동해물과 백두산이 마르고 닳도록 하느님이 보우하사 우리나라 만세. 무궁화 삼천리 화려 강산 대한 사람, 대한으로 길이 보전하세."
+# print(h[ :48]+f+h[50:])
+# poison="이 파이썬 문장에는 독이 있어!"
+# print("독" in poison)
+# print("약" not in poison)
+# number="12345678"
+# print("1" in number)
+# message="다른 연산자끼리 섞어쓰는 것도 가능해"
+# print("연산자" in message[2:10])
+# print("연산자" not in "정말 다양한 방법으로" + "연산자를 쓸 수 있어")
+# string="helloPython"
+# number="12345"
+# print(string.isalpha())
+# print(string.isnumeric())
+# print(number.isalpha())
+# print(number.isnumeric())
+# bad="국밥 컵밥 초밥 김밥 비빔밥"
+# print("가장 앞에 있는 밥은" +str(bad.find("밥"))+"번째!")
+# h="강낭콩 옆 빈 콩깍지는 완두콩 깐 빈 콩깍지고 완두콩 옆 빈 콩깍지는 강낭콩 깐 빈 콩깍지다."
+# print("첫번째 완두콩은 " +str(h.find("완두콩"))+"번째에 있습니다.")
+# print("두번째 완두콩은 " +str(h.rfind("완두콩"))+"번째에 있습니다.")
+h=input("이메일을 입력해주세요 :")
+print("이 이메일의 아이디는 "+ h[:(h.find("@"))]+"입니다")
